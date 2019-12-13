@@ -5,5 +5,5 @@ Since the camera on the RC car is moving through a horizontal place, each frame 
 ***
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/mask.png" alt="mask" width="200"/>
 &
-![Canny](https://raw.githubusercontent.com/kazuki-shin/av-perception/master/canny.png)
-=![Masked](https://raw.githubusercontent.com/kazuki-shin/av-perception/master/masked.png)
+<img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/canny.png" alt="canny" width="200"/>
+=<img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/masked.png" alt="masked" width="200"/>
