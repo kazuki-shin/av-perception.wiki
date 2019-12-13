@@ -1,1 +1,4 @@
-TODO
+### Reading Input Frames
+To get each image frames from an input video I used ffmpeg, similar to Project 5. I processed each frame as follows. 
+### Masking to Find Region of Interest
+Since the camera on the RC car is moving through a horizontal place, each frame will have the same region of interest. To only focus on this region, we created a mask, which was applied to Canny-edge detected version of the frame.
