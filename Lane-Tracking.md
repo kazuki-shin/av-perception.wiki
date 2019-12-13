@@ -9,6 +9,6 @@ Since the camera on the RC car is moving through a horizontal place, each frame 
 =
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/masked.png" alt="masked" width="250"/>
 <h3>OpenCV's Line Detector</h3>
-Next, we used OpenCV's line segment detector to detect all lines in this filtered down image. Specifically, `cv2.createLineSegmentDetector()` and `lsd.detect()`. We initially used the `lsd.drawSegments()` function from OpenCV to display the lines on the image, however we opted to create our own line drawing function in order to change the line width. 
+Next, we used OpenCV's line segment detector to detect all lines in this filtered down image. Specifically, <code>cv2.createLineSegmentDetector()</code> and <code>lsd.detect()</code>. We initially used the <code>lsd.drawSegments()</code> function from OpenCV to display the lines on the image, however we opted to create our own line drawing function in order to change the line width. 
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/small_lines.png" alt="small" width="600"/>
 <h3></h3>
