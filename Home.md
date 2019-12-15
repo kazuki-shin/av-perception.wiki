@@ -7,7 +7,14 @@
 * Human Detection
 
 # Project Proposal
-# 1. ROS architecture
+# 1. Building the RC (Kazuki) 
+<h3>ROS Architecture</h3>
+Add Info
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+<h3>RC</h3>
+Add Info
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+
 # 2. Video Stitching (Kshitij)
 
 ## Overview
@@ -37,6 +44,13 @@ As can be seen from the image above, there are way too many lines detected that 
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/big_lines.png" alt="big_lines" width="600"/>
 
 # 5. Traffic Light Detection
+<h3>Aneesh 1</h3>
+Add Info
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+<h3>Aneesh 2</h3>
+Add Info
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+
 # 6. Human Detection
 <h3>Darknet Yolo Architecture</h3>
 Add Info
