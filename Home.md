@@ -38,4 +38,9 @@ As can be seen from the image above, there are way too many lines detected that 
 
 # 5. Traffic Light Detection
 # 6. Human Detection
+<h3>Filtering to Relevant Lines</h3>
+As can be seen from the image above, there are way too many lines detected that are not a part of the lane, even with the mask. To filter this down, we decided to only exclude lines less than a certain thresholded length, as well as lines whose angles are close to horizontal or vertical. 
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+
+
 
