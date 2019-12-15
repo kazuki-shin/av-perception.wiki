@@ -3,6 +3,7 @@
 * Video Stitching
 * Image Processing and Enhancement
 * Lane Tracking
+* Stop Sign Detection
 * Traffic Light Detection
 * Human Detection
 
