@@ -28,7 +28,7 @@ We experimented with multiple configurations of cameras to get the optimal overl
 <h3>Contrast Enhancement</h3>
 
 # 4. Lane Tracking
-[https://www.youtube.com/watch?v=aBdBwSj_L_E](Lane Tracking Results)
+<a>https://www.youtube.com/watch?v=aBdBwSj_L_E</a>
 ### Reading Input Frames
 To get each image frames from an input video I used ffmpeg, similar to Project 5. I processed each frame as follows. 
 ### Masking to Find Region of Interest
