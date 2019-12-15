@@ -38,3 +38,4 @@ As can be seen from the image above, there are way too many lines detected that 
 
 # 5. Traffic Light Detection
 # 6. Human Detection
+
