@@ -1,6 +1,4 @@
-# Welcome to the av-perception wiki!
-
-Project Pipeline
+# Project Pipeline
 * ROS architecture
 * Video Stitching
 * Image Processing and Enhancement
