@@ -42,9 +42,10 @@ Next, we used OpenCV's line segment detector to detect all lines in this filtere
 <h3>Filtering to Relevant Lines</h3>
 As can be seen from the image above, there are way too many lines detected that are not a part of the lane, even with the mask. To filter this down, we decided to only exclude lines less than a certain thresholded length, as well as lines whose angles are close to horizontal or vertical. 
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/big_lines.png" alt="big_lines" width="600"/>
+
 # 5. Traffic Light Detection
-<h3>Aneesh 1</h3>
-Add Info
+<h3>Stop Sign Detection</h3>
+In order to detect stop signs, our goal was to detecting octagonal shapes within the image. To do this we used Open CV's <code>cv2.threshold()</code> to get a threshold in which we could detect contours within our given image. If the pixel was greater than the default threshold value of 0, the pixels were set with values up to 255.  Using the threshold, we used <code>cv2.findContours()</code> to 
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
 <h3>Aneesh 2</h3>
 Add Info
