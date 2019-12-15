@@ -46,17 +46,14 @@ Next, we used OpenCV's line segment detector to detect all lines in this filtere
 As can be seen from the image above, there are way too many lines detected that are not a part of the lane, even with the mask. To filter this down, we decided to only exclude lines less than a certain thresholded length, as well as lines whose angles are close to horizontal or vertical. 
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/big_lines.png" alt="big_lines" width="600"/>
 
-# 5. Traffic Light Detection
-<h2>Stop Sign Detection</h2>
-<h3>Overview</h3>
+# 5. Stop Sign Detection
 In order to detect stop signs, our goal was to detecting octagonal shapes within the image. To do this we used Open CV's <code>cv2.threshold()</code> to get a threshold in which we could detect contours within our given image. If the pixel was greater than the default threshold value of 0, the pixels were set with values up to 255.  Using the threshold, we used <code>cv2.findContours()</code> to find sets of continuous points above the threshold in which the colors or intensities matched. This function returns all the identifiable objects in the image. We then looped through every object and used the <code>cv2.approxPolyDP()</code> to approximate the number of sides in the object. If that was equal to 8, we knew that it was an octagon, and we assumed that to be the stop sign.
-<h3>Difficulties</h3>
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
 <h3>Aneesh 2</h3>
 Add Info
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
 
-# 6. Human Detection
+# 7. Human Detection
 <h3>Darknet Yolo Architecture</h3>
 Add Info
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
