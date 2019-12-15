@@ -1,4 +1,12 @@
-Welcome to the av-perception wiki!
+# Welcome to the av-perception wiki!
+
+Project Pipeline
+* ROS architecture
+* Video Stitching
+* Image Processing and Enhancement
+* Lane Tracking
+* Traffic Light Detection
+* Human Detection
 
 # Project Proposal
 # 1. ROS architecture
