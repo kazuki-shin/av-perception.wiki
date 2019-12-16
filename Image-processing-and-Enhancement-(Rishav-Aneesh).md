@@ -1,1 +1,0 @@
-For image enhancement and processing, we did some simple image contrast and color enhancement, similar to what was on done for project 1. 
