@@ -31,7 +31,7 @@ Contrasting an image was implemented with the goal of generating more defined ed
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/contrasted_Image.png?raw=true" alt="small" width="600"/> 
 
 # 4. Lane Tracking
-<a> https://youtu.be/aBdBwSj_L_E </a>
+Final lane tracking video: <a> https://youtu.be/aBdBwSj_L_E </a>
 ### Reading Input Frames
 To get each image frames from an input video I used ffmpeg, similar to Project 5. I processed each frame as follows. 
 ### Masking to Find Region of Interest
