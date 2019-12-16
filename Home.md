@@ -21,6 +21,7 @@ We stitch images with cameras at angles 45 degrees to the left and right of the 
 
 ## Difficulties
 We experimented with multiple configurations of cameras to get the optimal overlap while taking advantages of three cameras. We also experimented with RANSAC threshold to improve the image stitching.
+<br> https://youtu.be/Q6waUAMwE_o
 
 # 3. Image Processing and Enhancement
 <h3>Contrast Enhancement</h3>
