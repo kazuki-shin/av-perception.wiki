@@ -60,7 +60,7 @@ In order to detect traffic lights, we used both shape detection and color detect
 
 # 7. Human Detection
 <h3>Pretrained Network: Yolo v3 Darknet</h3>
-A huge component of vision for autonomous vehicles is the ability to detect pedestrians who are walking across the street. Since the human body is hard to detect using the basic techniques we know from OpenCV, we took the approach of using a pretrained 
+A huge component of vision for autonomous vehicles is the ability to detect pedestrians who are walking across the street. Since the human body is hard to detect using the basic techniques we know from OpenCV, we took the approach of using YOLO, a state-of-the-art real-time object detection model.
 
 YOLOv3 is extremely fast and accurate. It applies a single neural network to the full image. This network divides the image into regions and predicts bounding boxes and probabilities for each region. These bounding boxes are weighted by the predicted probabilities.
 
