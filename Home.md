@@ -59,11 +59,11 @@ In order to detect traffic lights, we used both shape detection and color detect
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/finalCircleDetection.png?raw=true" alt="big_lines" width="600"/>
 
 # 7. Human Detection
-<h3>Darknet Yolo Architecture</h3>
-Add Info
+<h3>Pretrained Network: Yolo v3 Darknet</h3>
+A huge component of vision for autonomous vehicles is the ability to detect pedestrians who are walking across the street. Since the human body is hard to detect using the basic techniques we know from OpenCV, we took the approach of using a pretrained 
+
+The architecture applies a single neural network to the full image. This network divides the image into regions and predicts bounding boxes and probabilities for each region. These bounding boxes are weighted by the predicted probabilities.The darkeet model has several advantages over classifier-based systems. It looks at the whole image at test time so its predictions are informed by global context in the image. It also makes predictions with a single network evaluation unlike systems like R-CNN which require thousands for a single image. This makes it extremely fast, more than 1000x faster than R-CNN and 100x faster than Fast R-CNN. https://pjreddie.com/darknet/yolo/ 
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
-<h3>Our results</h3>
-Add Info
-<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+
 
 
