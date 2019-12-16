@@ -8,13 +8,13 @@
 * Human Detection
 
 # Project Proposal
-# 1. Building the RC (Kazuki) 
+# 1. Building the RC
 <h3>ROS Architecture</h3>
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/rc.png?raw=true" alt="big_lines" width="600"/>
 <br>
 Hello i will add description here
 
-# 2. Video Stitching (Kshitij)
+# 2. Video Stitching
 
 ## Overview
 We stitch images with cameras at angles 45 degrees to the left and right of the centre camera. We do this so that we can detect stop signs and humans outside the field of view of the cybertruck To stitch two overlapping video frames together, we map one image plane to the other. We identify key points in both images, match between them to find point correspondences, and compute a projective transformation, called a homography that maps from one set of points to the other. Once we recover the homography, we project all frames onto the same coordinate space, and stitch them together to generate the video output. We detect lanes using the center camera for better stability and then we use the stitched images to detect humans and stop signs in side cameras
