@@ -1,4 +1,4 @@
-# Welcome to the wiki page for RC vehicle vision!
+# Welcome to the wiki page for autonomous_vehicle_perception!
 * Vision RC build and ROS Architecture (Kazuki)
 * Video Stitching (Kshitij)
 * Image Processing and Enhancement (Aneesh and Rishav)
