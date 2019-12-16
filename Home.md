@@ -1,11 +1,11 @@
 # Project Pipeline
-* ROS architecture
-* Video Stitching
-* Image Processing and Enhancement
-* Lane Tracking
-* Stop Sign Detection
-* Traffic Light Detection
-* Human Detection
+* Vision RC build and ROS Architecture (Kazuki)
+* Video Stitching (Kshitij)
+* Image Processing and Enhancement (Aneesh and Rishav)
+* Lane Tracking (Rishav)
+* Stop Sign Detection (Aneesh)
+* Traffic Light Detection (Aneesh)
+* Human Detection (Kazuki and Kshitij)
 
 # Project Proposal
 # 1. Building the RC
