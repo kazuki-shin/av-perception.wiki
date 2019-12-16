@@ -1,4 +1,4 @@
-# Project Pipeline
+# Welcome to the wiki page for RC vehicle vision!
 * Vision RC build and ROS Architecture (Kazuki)
 * Video Stitching (Kshitij)
 * Image Processing and Enhancement (Aneesh and Rishav)
@@ -7,7 +7,7 @@
 * Traffic Light Detection (Aneesh)
 * Human Detection (Kazuki and Kshitij)
 
-# CS 445: RC vehicle vision Wiki Page
+# Project Pipeline
 # 1. Building the RC
 <h3>Vision RC build and ROS Architecture</h3>
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/rc.png?raw=true" alt="big_lines" width="600"/>
