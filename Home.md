@@ -52,10 +52,7 @@ In order to detect stop signs, our goal was to detecting octagonal shapes within
 
 # 6. Traffic Light Detection
 In order to detect traffic lights, we used both shape detection and color detection. We initially tried to just use shape detection using <code>cv2.HoughCircles()</code> to try and recognize the circles for the red, green, and yellow lights. After running our program on an image with no background noise at all this worked very well. Unfortunately, with background noise, the function was detecting several circles across the image and so it failed to detect just the traffic lights specifically. That is why we decided to add another element to our analysis, namely color detection. We used HSV to first create masks for the colors red, yellow and green. After deciding on the range of HSV values we wanted to consider for each color, we used <code> cv2.inRange() </code> to create the mask with values in this range. We then passed in the three masks into <code>cv2.HoughCircles()</code> to detect the red, green and yellow circles in the image. We then parsed the objects returned to us from <code>cv2.HoughCircles()</code> to evaluate which of them most aligned with the traffic lights. This analysis was done by looking at the center (x,y) coordinate returned to use from HoughCircles and evaluating coordinates within a radius of 5. If the majority of those points were also the same color as the center (x,y) coordinate we deemed that to be a traffic light. In order to confirm our results we circled the object using <code>cv2.circle()</code> and labeled it with the color our functions recognized using <code>cv2.putText()</code>. Traffic light detection has some great applications for the RC because it when green is detected, the RC will go. For yellow it will start to slow down and for red it will stop.
-<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
-<h3>Aneesh 2</h3>
-Add Info
-<img src="https://github.com/kazuki-shin/av-perception/blob/master/human.jpg?raw=true" alt="big_lines" width="600"/>
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/finalCircleDetection.png?raw=true" alt="big_lines" width="600"/>
 
 # 7. Human Detection
 <h3>Darknet Yolo Architecture</h3>
