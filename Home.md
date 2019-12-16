@@ -10,7 +10,7 @@
 # Project Proposal
 # 1. Building the RC (Kazuki) 
 <h3>ROS Architecture</h3>
-<img src="https://github.com/kazuki-shin/av-perception/blob/master/rc.png?raw=true" alt="big_lines" width="600"/>
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/rc.png?raw=true" alt="big_lines" width="600"/> \
 Hello i will add description here
 
 # 2. Video Stitching (Kshitij)
