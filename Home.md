@@ -24,7 +24,11 @@ We experimented with multiple configurations of cameras to get the optimal overl
 
 # 3. Image Processing and Enhancement
 <h3>Contrast Enhancement</h3>
-Contrasting an image was implemented with the goal of generating more defined edges within the image. Image contrast would help the RC better decipher objects thus increasing the overall detection accuracy. Increasing contrast de-noises the overall image, creating more defined edges.  
+Contrasting an image was implemented with the goal of generating more defined edges within the image. Image contrast would help the RC better decipher objects thus increasing the overall detection accuracy. Increasing contrast de-noises the overall image, creating more defined edges.
+<h4> Original Image </h4>
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/original_Image.png?raw=true" alt="small" width="600"/> 
+<h4> Contrasted Image </h4>
+<img src="https://github.com/kazuki-shin/av-perception/blob/master/contrasted_Image.png?raw=true" alt="small" width="600"/> 
 
 # 4. Lane Tracking
 <a>https://www.youtube.com/watch?v=aBdBwSj_L_E</a>
