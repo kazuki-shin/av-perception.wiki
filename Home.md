@@ -7,7 +7,7 @@
 * Traffic Light Detection (Aneesh)
 * Human Detection (Kazuki and Kshitij)
 
-# Project Proposal
+# CS 445: RC vehicle vision Wiki Page
 # 1. Building the RC
 <h3>Vision RC build and ROS Architecture</h3>
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/rc.png?raw=true" alt="big_lines" width="600"/>
