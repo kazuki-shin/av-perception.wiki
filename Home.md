@@ -22,7 +22,7 @@ We stitch images with cameras at angles 45 degrees to the left and right of the 
 ## Difficulties
 We experimented with multiple configurations of cameras to get the optimal overlap while taking advantages of three cameras. We also experimented with RANSAC threshold to improve the image stitching.
 <br>
-<br> https://youtu.be/Q6waUAMwE_o
+<br> RC 3 camera frame stitching video: https://youtu.be/Q6waUAMwE_o
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/contrasted_Image.png?raw=true" alt="small" width="600"/>
 
 # 3. Image Processing and Enhancement
