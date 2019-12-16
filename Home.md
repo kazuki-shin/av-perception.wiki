@@ -46,7 +46,7 @@ Next, we used OpenCV's line segment detector to detect all lines in this filtere
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/small_lines.png" alt="small" width="600"/>
 <h3>Filtering to Relevant Lines</h3>
 As can be seen from the image above, there are way too many lines detected that are not a part of the lane, even with the mask. To filter this down, we decided to only exclude lines less than a certain thresholded length, as well as lines whose angles are close to horizontal or vertical.
-<br> https://youtu.be/aBdBwSj_L_E
+<a> https://youtu.be/aBdBwSj_L_E </a>
 <img src="https://raw.githubusercontent.com/kazuki-shin/av-perception/master/big_lines.png" alt="big_lines" width="600"/>
 
 # 5. Stop Sign Detection
