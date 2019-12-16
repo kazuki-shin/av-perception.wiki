@@ -9,10 +9,10 @@
 
 # Project Proposal
 # 1. Building the RC
-<h3>ROS Architecture</h3>
+<h3>Vision RC build and ROS Architecture</h3>
 <img src="https://github.com/kazuki-shin/av-perception/blob/master/rc.png?raw=true" alt="big_lines" width="600"/>
 <br>
-Hello i will add description here
+This project was very exciting because we were able to showcase the many computer visions techniques we learned from lecture and projects with a physical product, the vision RC. The main build on the vision RC car consists of the RC body, arduino for the motor controls, 3 logitech cameras for recording video, and Jetson TX1 for edge based computing and image processing. By using ROS we were able to create our own custom ROS package and communicate with the RC in real time. The camera and motor nodes published data to the master node which we then called a subscriber to read that information. Then that ROS bag information is processed with the many vision techniques described throughout the rest of the wiki. Finally, based off the newly calculated values, we publish new commands for the motor controller such as accelerate, break, and steer. Through the use of publishing and subscribing to particular ROS topics, we were able to control the RC seamlessly.
 
 # 2. Video Stitching
 
